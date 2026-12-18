@@ -1,0 +1,159 @@
+{
+  "client": "Chromium with real in-memory GenLayer JS signers in an isolated integration build",
+  "chainId": 61999,
+  "steps": [
+    {
+      "hash": "0xe5e259f5c2a85eed5f7adb293e3930e2c7d5a46974596729613d94f5bb8a0fb2",
+      "key": "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+      "sender": "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375",
+      "method": "list_lot",
+      "args": [
+        3888743461,
+        "Peach Lane Co-op",
+        3,
+        2,
+        1,
+        650,
+        2
+      ],
+      "receipt": {
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "SUCCESS"
+      }
+    },
+    {
+      "hash": "0x905b78c20a9a00b3cf5bb7d3d3a89f96d4b9f07cd43524b4e77e0d0054d56784",
+      "key": "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+      "sender": "0x78af1b7f5678e6c9812ad4d0de128e5da5e8cfde",
+      "method": "quote",
+      "args": [
+        "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+        2,
+        "I only accept tulips."
+      ],
+      "receipt": {
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "SUCCESS"
+      }
+    },
+    {
+      "hash": "0xb75d73b298f5453f5916754946acfaaaf3b6b2e7690ea57a3f3807043a3ede35",
+      "key": "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+      "sender": "0x78af1b7f5678e6c9812ad4d0de128e5da5e8cfde",
+      "method": "confirm",
+      "args": [
+        "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+        2,
+        "010",
+        "I only accept tulips."
+      ],
+      "receipt": {
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "SUCCESS"
+      }
+    },
+    {
+      "hash": "0x5314eb67f5ecdc2c121043298aea823ad2a37d1e4e055050a58d8787b8ea6e43",
+      "key": "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+      "sender": "0x7bb2f2b91ef106501e87bdf9dd2a1f6db910d4e6",
+      "method": "quote",
+      "args": [
+        "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+        1,
+        "Only tulips please."
+      ],
+      "receipt": {
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "SUCCESS"
+      }
+    },
+    {
+      "hash": "0x86650e31eb6e6aeb3937cb76fd864f3f8907eae035352927b4b97653428dee84",
+      "key": "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+      "sender": "0x7bb2f2b91ef106501e87bdf9dd2a1f6db910d4e6",
+      "method": "confirm",
+      "args": [
+        "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+        1,
+        "010",
+        "Only tulips please."
+      ],
+      "receipt": {
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "SUCCESS"
+      }
+    },
+    {
+      "hash": "0x768c2280c5c0c3c2790f015ab76927329fff35b3f9f8cbe586080fa2ba1cabfc",
+      "key": "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+      "sender": "0x78af1b7f5678e6c9812ad4d0de128e5da5e8cfde",
+      "method": "collect",
+      "args": [
+        "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461"
+      ],
+      "receipt": {
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "SUCCESS"
+      }
+    }
+  ],
+  "funding": [
+    {
+      "address": "0x4229D09aEeEDD17Fc47bC15a9fE9abA67f203375",
+      "hash": "0xfffe25caf7b8ce396485fdecd244c3ef0be7e6b2a165b0607a6be426a5199dae"
+    },
+    {
+      "address": "0x78af1b7f5678E6C9812aD4D0DE128e5da5E8CfdE",
+      "hash": "0x932ab6698e8e5dee4c757f4ea5f14c0a06e0b710e531a4b4cc952a6277b95fc6"
+    },
+    {
+      "address": "0x7bB2F2B91Ef106501E87bdF9dD2A1F6db910D4e6",
+      "hash": "0xe7e37b8e44ff77e5bd2875329364e98ad6a95ab115c5245526dea7f815a619a5"
+    }
+  ],
+  "address": "0xDF21b124686bE98c1E85408AeB13967c1d42Eaa1",
+  "final": {
+    "cents": 650,
+    "key": "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+    "left": [
+      3,
+      0,
+      1
+    ],
+    "name": "Peach Lane Co-op",
+    "orders": [
+      {
+        "buyer": "0x78af1b7f5678e6c9812ad4d0de128e5da5e8cfde",
+        "choice": 1,
+        "cost": 1300,
+        "mask": "010",
+        "note": "I only accept tulips.",
+        "qty": 2,
+        "status": "COLLECTED"
+      },
+      {
+        "buyer": "0x7bb2f2b91ef106501e87bdf9dd2a1f6db910d4e6",
+        "choice": 3,
+        "cost": 0,
+        "mask": "010",
+        "note": "Only tulips please.",
+        "qty": 1,
+        "status": "UNFILLED"
+      }
+    ],
+    "owner": "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375",
+    "seats": 2,
+    "state": "COMPLETE",
+    "stock": [
+      3,
+      2,
+      1
+    ]
+  }
+}

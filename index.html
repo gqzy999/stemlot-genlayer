@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Stemlot · The flower exchange</title>
+  </head>
+  <body>
+    <div class="awning"></div>
+    <header>
+      <button id="markets">Browse stalls</button
+      ><a class="brand" href="./">Stemlot<span>✽</span></a
+      ><button id="open">Sell flowers ＋</button>
+    </header>
+    <main>
+      <div class="market">
+        <div class="kicker">
+          <span id="badge"></span><span id="sync">Reading latest-final…</span>
+        </div>
+        <h1 id="name"></h1>
+        <div id="strap"></div>
+        <div id="flowers"></div>
+        <div class="note">
+          <span>✽</span>
+          <div>
+            <b>Substitutions, with consent.</b>
+            <p>
+              Choose acceptable flowers in your own words. GenLayer interprets
+              your note. Check the choices before committing to the batch.
+            </p>
+          </div>
+        </div>
+        <div class="links">
+          <button id="rules">How it clears</button
+          ><button id="copy">Share stall</button
+          ><button id="history">Trade record</button>
+        </div>
+      </div>
+      <section class="counter">
+        <div class="pass">
+          <button id="wallet"></button>
+          <div id="identity" hidden></div>
+        </div>
+        <article><div id="paper"></div></article>
+      </section>
+    </main>
+    <footer>
+      GenLayer · Stable Studionet 61999
+      <a href="https://github.com/gqzy999/stemlot-genlayer">Source code</a>
+    </footer>
+    <dialog id="sheet">
+      <button class="x" onclick="this.parentElement.close()">×</button>
+      <div id="body"></div>
+    </dialog>
+    <dialog id="pick"></dialog>
+    <div id="progress" hidden role="status">
+      <button id="hide">×</button><span id="message"></span>
+      <span id="receipt"></span> <button id="retry">Recheck</button>
+    </div>
+    <script type="module" src="./market.js"></script>
+  </body>
+</html>

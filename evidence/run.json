@@ -1,0 +1,435 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sourceSha256": "8902d08aa4dada22f4bc6d8632cecede9ccd5c7a64ebac8891e2c796e12f2941",
+  "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+  "delegate": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+  "partner": "0xe54b019668827ba7404d7e8249b83532ef623a61",
+  "steps": {
+    "deployment": {
+      "method": "deploy",
+      "args": [],
+      "sender": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x86a4e4e283acf26eeb2cff2394143663d2fa11d4d5b0649f7ae7677b4b5413be",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "address": "0xDF21b124686bE98c1E85408AeB13967c1d42Eaa1",
+        "sourceVerified": true
+      },
+      "verified": true
+    },
+    "stock": {
+      "method": "list_lot",
+      "args": [
+        1,
+        "Sunday flower exchange",
+        4,
+        4,
+        2,
+        875,
+        2
+      ],
+      "sender": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xfd2c4166efe8adfaa996fba7250b90d1ed535f499dc3b82df894396d8f731475",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "cents": 875,
+        "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        "name": "Sunday flower exchange",
+        "orders": [],
+        "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+        "seats": 2,
+        "state": "OPEN",
+        "stock": [
+          4,
+          4,
+          2
+        ]
+      },
+      "verified": true
+    },
+    "seller": {
+      "method": "quote",
+      "args": [
+        "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        4,
+        "I can only take roses."
+      ],
+      "sender": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x04d41f5156e4167893f49ff8aa3d629d6434e4fcc1e7dfdbcf02dd114ab104ee",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "BUYERS_ONLY",
+      "readback": {
+        "cents": 875,
+        "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        "name": "Sunday flower exchange",
+        "orders": [],
+        "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+        "seats": 2,
+        "state": "OPEN",
+        "stock": [
+          4,
+          4,
+          2
+        ]
+      },
+      "verified": true
+    },
+    "flex": {
+      "method": "quote",
+      "args": [
+        "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        4,
+        "Roses or tulips are equally fine. No lilies."
+      ],
+      "sender": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xec17f1d0e684bc38b5906d10379a127724030fcc7b447a727c1c9cf5e88c3c87",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "cents": 875,
+        "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        "name": "Sunday flower exchange",
+        "orders": [],
+        "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+        "seats": 2,
+        "state": "OPEN",
+        "stock": [
+          4,
+          4,
+          2
+        ]
+      },
+      "verified": true
+    },
+    "tamper": {
+      "method": "confirm",
+      "args": [
+        "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        4,
+        "111",
+        "Roses or tulips are equally fine. No lilies."
+      ],
+      "sender": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xc1676f7f096e7b6daafe46cca8062b375bf60908663fac3c82c25c20b9a35232",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "QUOTE_CHANGED",
+      "readback": {
+        "cents": 875,
+        "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        "name": "Sunday flower exchange",
+        "orders": [],
+        "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+        "seats": 2,
+        "state": "OPEN",
+        "stock": [
+          4,
+          4,
+          2
+        ]
+      },
+      "verified": true
+    },
+    "first": {
+      "method": "confirm",
+      "args": [
+        "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        4,
+        "110",
+        "Roses or tulips are equally fine. No lilies."
+      ],
+      "sender": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x682381ff5e805a4fbcb2f2e61f94a9ab0dc62fb69704fc74ff17a758b412ccf8",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "cents": 875,
+        "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        "name": "Sunday flower exchange",
+        "orders": [
+          {
+            "buyer": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+            "mask": "110",
+            "note": "Roses or tulips are equally fine. No lilies.",
+            "qty": 4
+          }
+        ],
+        "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+        "seats": 2,
+        "state": "OPEN",
+        "stock": [
+          4,
+          4,
+          2
+        ]
+      },
+      "verified": true
+    },
+    "strict": {
+      "method": "quote",
+      "args": [
+        "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        4,
+        "I can only take roses."
+      ],
+      "sender": "0xe54b019668827ba7404d7e8249b83532ef623a61",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x9b562d495cba016426206cceee91eb9118331d521a167e8e400748e0f53da579",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "cents": 875,
+        "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        "name": "Sunday flower exchange",
+        "orders": [
+          {
+            "buyer": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+            "mask": "110",
+            "note": "Roses or tulips are equally fine. No lilies.",
+            "qty": 4
+          }
+        ],
+        "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+        "seats": 2,
+        "state": "OPEN",
+        "stock": [
+          4,
+          4,
+          2
+        ]
+      },
+      "verified": true
+    },
+    "clear": {
+      "method": "confirm",
+      "args": [
+        "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        4,
+        "100",
+        "I can only take roses."
+      ],
+      "sender": "0xe54b019668827ba7404d7e8249b83532ef623a61",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x1e433894190cb32b2a2aaaac41a1533cd6c5d5387b6c0702f8b391218481974c",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "cents": 875,
+        "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        "left": [
+          0,
+          0,
+          2
+        ],
+        "name": "Sunday flower exchange",
+        "orders": [
+          {
+            "buyer": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+            "choice": 1,
+            "cost": 3500,
+            "mask": "110",
+            "note": "Roses or tulips are equally fine. No lilies.",
+            "qty": 4,
+            "status": "RESERVED"
+          },
+          {
+            "buyer": "0xe54b019668827ba7404d7e8249b83532ef623a61",
+            "choice": 0,
+            "cost": 3500,
+            "mask": "100",
+            "note": "I can only take roses.",
+            "qty": 4,
+            "status": "RESERVED"
+          }
+        ],
+        "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+        "seats": 2,
+        "state": "CLEARED",
+        "stock": [
+          4,
+          4,
+          2
+        ]
+      },
+      "verified": true
+    },
+    "pickup": {
+      "method": "collect",
+      "args": [
+        "0x1440e5700b0685db18662fff8bf762a5c17a401a/1"
+      ],
+      "sender": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x934edaaeaa0c22575b757b3313176abc025fb7fe3c1b846c0c2e430935be002e",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "cents": 875,
+        "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        "left": [
+          0,
+          0,
+          2
+        ],
+        "name": "Sunday flower exchange",
+        "orders": [
+          {
+            "buyer": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+            "choice": 1,
+            "cost": 3500,
+            "mask": "110",
+            "note": "Roses or tulips are equally fine. No lilies.",
+            "qty": 4,
+            "status": "COLLECTED"
+          },
+          {
+            "buyer": "0xe54b019668827ba7404d7e8249b83532ef623a61",
+            "choice": 0,
+            "cost": 3500,
+            "mask": "100",
+            "note": "I can only take roses.",
+            "qty": 4,
+            "status": "RESERVED"
+          }
+        ],
+        "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+        "seats": 2,
+        "state": "CLEARED",
+        "stock": [
+          4,
+          4,
+          2
+        ]
+      },
+      "verified": true
+    },
+    "duplicate": {
+      "method": "collect",
+      "args": [
+        "0x1440e5700b0685db18662fff8bf762a5c17a401a/1"
+      ],
+      "sender": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x0043f4de156301e4d1bbfedbc3c70bbb3fba49075a94dc21f9212cd22f4bc201",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "NO_RESERVATION",
+      "readback": {
+        "cents": 875,
+        "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        "left": [
+          0,
+          0,
+          2
+        ],
+        "name": "Sunday flower exchange",
+        "orders": [
+          {
+            "buyer": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+            "choice": 1,
+            "cost": 3500,
+            "mask": "110",
+            "note": "Roses or tulips are equally fine. No lilies.",
+            "qty": 4,
+            "status": "COLLECTED"
+          },
+          {
+            "buyer": "0xe54b019668827ba7404d7e8249b83532ef623a61",
+            "choice": 0,
+            "cost": 3500,
+            "mask": "100",
+            "note": "I can only take roses.",
+            "qty": 4,
+            "status": "RESERVED"
+          }
+        ],
+        "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+        "seats": 2,
+        "state": "CLEARED",
+        "stock": [
+          4,
+          4,
+          2
+        ]
+      },
+      "verified": true
+    },
+    "complete": {
+      "method": "collect",
+      "args": [
+        "0x1440e5700b0685db18662fff8bf762a5c17a401a/1"
+      ],
+      "sender": "0xe54b019668827ba7404d7e8249b83532ef623a61",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x3133664194debc31d85fc90fc99a8053cce1c8ff9ea3f2aa1d8ce68a969a9f32",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "cents": 875,
+        "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+        "left": [
+          0,
+          0,
+          2
+        ],
+        "name": "Sunday flower exchange",
+        "orders": [
+          {
+            "buyer": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+            "choice": 1,
+            "cost": 3500,
+            "mask": "110",
+            "note": "Roses or tulips are equally fine. No lilies.",
+            "qty": 4,
+            "status": "COLLECTED"
+          },
+          {
+            "buyer": "0xe54b019668827ba7404d7e8249b83532ef623a61",
+            "choice": 0,
+            "cost": 3500,
+            "mask": "100",
+            "note": "I can only take roses.",
+            "qty": 4,
+            "status": "COLLECTED"
+          }
+        ],
+        "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+        "seats": 2,
+        "state": "COMPLETE",
+        "stock": [
+          4,
+          4,
+          2
+        ]
+      },
+      "verified": true
+    }
+  },
+  "faucet": {
+    "0x1440e5700b0685db18662fff8bf762a5c17a401a": "0x935624cc01910de0eec4765d879ebd685a8c90a8c9875e29ee80f5756c590a83",
+    "0x71aa54ca3404e30352628b1befa1b8cc72bde572": "0xbc9f2a665ebb645d8b0adb4d54981d4e70fe88420f2b7908225649a876bbefeb",
+    "0xe54b019668827ba7404d7e8249b83532ef623a61": "0x8df321df6b0827bc67d95f2f164aa9091984118eb3b7c3fd7cacbfb805259846"
+  },
+  "address": "0xDF21b124686bE98c1E85408AeB13967c1d42Eaa1"
+}

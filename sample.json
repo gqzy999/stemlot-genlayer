@@ -1,0 +1,61 @@
+{
+  "address": "0xDF21b124686bE98c1E85408AeB13967c1d42Eaa1",
+  "record": {
+    "cents": 875,
+    "key": "0x1440e5700b0685db18662fff8bf762a5c17a401a/1",
+    "left": [
+      0,
+      0,
+      2
+    ],
+    "name": "Sunday flower exchange",
+    "orders": [
+      {
+        "buyer": "0x71aa54ca3404e30352628b1befa1b8cc72bde572",
+        "choice": 1,
+        "cost": 3500,
+        "mask": "110",
+        "note": "Roses or tulips are equally fine. No lilies.",
+        "qty": 4,
+        "status": "COLLECTED"
+      },
+      {
+        "buyer": "0xe54b019668827ba7404d7e8249b83532ef623a61",
+        "choice": 0,
+        "cost": 3500,
+        "mask": "100",
+        "note": "I can only take roses.",
+        "qty": 4,
+        "status": "COLLECTED"
+      }
+    ],
+    "owner": "0x1440e5700b0685db18662fff8bf762a5c17a401a",
+    "seats": 2,
+    "state": "COMPLETE",
+    "stock": [
+      4,
+      4,
+      2
+    ]
+  },
+  "hashes": {
+    "stock": "0xfd2c4166efe8adfaa996fba7250b90d1ed535f499dc3b82df894396d8f731475",
+    "flex": "0xec17f1d0e684bc38b5906d10379a127724030fcc7b447a727c1c9cf5e88c3c87",
+    "first": "0x682381ff5e805a4fbcb2f2e61f94a9ab0dc62fb69704fc74ff17a758b412ccf8",
+    "strict": "0x9b562d495cba016426206cceee91eb9118331d521a167e8e400748e0f53da579",
+    "clear": "0x1e433894190cb32b2a2aaaac41a1533cd6c5d5387b6c0702f8b391218481974c",
+    "pickup": "0x934edaaeaa0c22575b757b3313176abc025fb7fe3c1b846c0c2e430935be002e",
+    "complete": "0x3133664194debc31d85fc90fc99a8053cce1c8ff9ea3f2aa1d8ce68a969a9f32"
+  },
+  "second": {
+    "key": "0x4229d09aeeedd17fc47bc15a9fe9aba67f203375/3888743461",
+    "hashes": {
+      "1 list_lot": "0xe5e259f5c2a85eed5f7adb293e3930e2c7d5a46974596729613d94f5bb8a0fb2",
+      "2 quote": "0x905b78c20a9a00b3cf5bb7d3d3a89f96d4b9f07cd43524b4e77e0d0054d56784",
+      "3 confirm": "0xb75d73b298f5453f5916754946acfaaaf3b6b2e7690ea57a3f3807043a3ede35",
+      "4 quote": "0x5314eb67f5ecdc2c121043298aea823ad2a37d1e4e055050a58d8787b8ea6e43",
+      "5 confirm": "0x86650e31eb6e6aeb3937cb76fd864f3f8907eae035352927b4b97653428dee84",
+      "6 collect": "0x768c2280c5c0c3c2790f015ab76927329fff35b3f9f8cbe586080fa2ba1cabfc"
+    }
+  }
+}
